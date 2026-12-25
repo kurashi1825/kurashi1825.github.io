@@ -19,13 +19,14 @@
           "kind": "格安SIM",
           "bestFor": "端末セットで初期設定の手間を減らしたい人",
           "notes": [
-            "端末あり／なしで料金体系が分かれる"
+            "端末あり／なしで料金体系が分かれる",
+            "2026-12-21〜A8.net提携広告が一時停止中（再開未定）のため公式サイトへ直リンク（2026-12-25切替）。停止前のA8リンク: https://px.a8.net/svt/ejp?a8mat=4BGMK5+6UHHZU+3UM0+5YRHE"
           ],
           "priceHint": null,
           "verifiedAt": null,
-          "cta": "https://px.a8.net/svt/ejp?a8mat=4BGMK5+6UHHZU+3UM0+5YRHE",
-          "affiliate": true,
-          "linkStatus": "提携済み（A8実リンク）"
+          "cta": "https://www.libmo.jp/plan/",
+          "affiliate": false,
+          "linkStatus": "提携一時停止中（2026-12-21〜再開未定・公式サイトへ直リンク）"
         },
         {
           "name": "BB.exciteモバイル Fit",
