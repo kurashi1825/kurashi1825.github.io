@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>格安SIM乗り換え後の初期設定｜APN・通話・SMSの確認手順｜くらし比較ラボ</title>
+<meta name="description" content="格安SIMへの乗り換え後、ネットや電話がつながらないときは何を確認する？iPhone・Android別のAPN設定、SIMの選択、通話・SMSの動作確認を5ステップで解説。症状ごとの対処法と、eSIM削除前の注意点も紹介します。">
+<link rel="canonical" href="https://kurashi1825.github.io/articles/sim-norikae-apn.html">
+<link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="格安SIM乗り換え後の初期設定｜APN・通話・SMSの確認手順">
+<meta property="og:description" content="格安SIM乗り換え後の初期設定を5ステップで解説。iPhone・Android別のAPN設定、SIMの選択、通話・SMSの確認、つながらないときの症状別の対処を公式案内でまとめました。">
+<meta property="og:url" content="https://kurashi1825.github.io/articles/sim-norikae-apn.html">
+<meta property="og:site_name" content="くらし比較ラボ">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "格安SIM乗り換え後の初期設定｜APN・通話・SMSの確認手順", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "ja", "author": {"@type": "Organization", "name": "くらし比較ラボ"}, "publisher": {"@type": "Organization", "name": "くらし比較ラボ"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kurashi1825.github.io/"}, {"@type": "ListItem", "position": 2, "name": "スマホ", "item": "https://kurashi1825.github.io/categories/sim.html"}, {"@type": "ListItem", "position": 3, "name": "乗り換え後の初期設定とAPN", "item": "https://kurashi1825.github.io/articles/sim-norikae-apn.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "SIMを入れ替えるだけで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "自動設定できる場合もあります。機種と契約先の案内でAPN設定の要否を確認しましょう。"}}, {"@type": "Question", "name": "iPhoneでAPNの入力画面がありません。", "acceptedAnswer": {"@type": "Answer", "text": "APNの編集が許可されていない回線もあります。指定プロファイルや自動設定など、契約先の方法を確認してください（Apple公式・2026年12月29日確認）。"}}, {"@type": "Question", "name": "電話ができるのにネットが使えません。", "acceptedAnswer": {"@type": "Answer", "text": "データ通信用のSIM、モバイルデータ通信、APNの順に確認してください。通話ができるだけではデータ通信の成功を意味しません。"}}, {"@type": "Question", "name": "Wi-FiではLINEが使えるのにSMSが届きません。", "acceptedAnswer": {"@type": "Answer", "text": "SMS対応契約か、携帯回線が有効かを確認しましょう。アプリのメッセージとSMSは同じではありません（Apple公式・2026年12月29日確認）。"}}, {"@type": "Question", "name": "eSIMを削除すれば直りますか？", "acceptedAnswer": {"@type": "Answer", "text": "最初から削除するのは避けましょう。再発行や再設定が必要になる場合があります。契約先の指示を受けて対応してください。"}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img class="brand-mark" src="../assets/img/logo.svg" alt="" width="26" height="26"><span class="brand-text">くらし比較ラボ</span></a>
+    <nav class="site-nav" aria-label="カテゴリ">
+      <a href="../categories/sim.html">スマホ</a>
+      <a href="../categories/wifi.html">回線</a>
+      <a href="../categories/card.html">カード</a>
+      <a href="../categories/cashback.html">キャッシュバック</a>
+      <a href="../categories/education.html">学び</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <nav class="breadcrumb" aria-label="パンくず"><a href="../">ホーム</a><span>›</span><a href="../categories/sim.html">スマホ</a><span>›</span>乗り換え後の初期設定とAPN</nav>
+
+  <div class="page-hero">
+    <span class="eyebrow">読みもの</span>
+    <h1>格安SIM乗り換え後の初期設定｜APN・通話・SMSの確認手順</h1>
+    <p class="lead">格安SIMへの乗り換え後は、SIMが認識されても通信設定が必要な場合があります。iPhoneとAndroidでは、APN（インターネットの接続先）の設定方法が異なります。開通状況、SIMの選択、通信・通話・SMSを順番に確認すれば、原因を切り分けやすくなります。Apple・Google・IIJmio・楽天モバイルの公式案内を2026年12月29日に確認して整理しました。</p>
+    <p class="meta">2026年12月29日 更新・くらし比較ラボ編集部</p>
+  </div>
+
+  <p class="note"><span class="pr-tag">PR</span> この記事には広告が含まれます。ボタンは提携先の公式サイト・申込ページへ移動します。料金と条件はリンク先で最新をご確認ください。</p>
+
+  <section class="summary-box" aria-labelledby="s3">
+    <h2 id="s3"><span class="sb-ic" aria-hidden="true">📝</span>3行まとめ</h2>
+    <ol>
+      <li>
+        <span class="sn" aria-hidden="true">1</span>
+        <div class="sb-body">
+          <p><strong>乗り換え後は「開通→回線の選択→APN→動作確認→症状別の対処」の順で確認</strong>。SIMが認識されていても、通信設定が必要な場合があります。</p>
+          <div class="sb-cta">
+            <a class="sb-btn ghost" href="sim-norikae-nissu.html">乗り換えは何日かかる？開通までの日数を見る<span class="arrow" aria-hidden="true">›</span></a>
+          </div>
+        </div>
+      </li>
+      <li>
+        <span class="sn" aria-hidden="true">2</span>
+        <div class="sb-body">
+          <p><strong>iPhoneとAndroidでAPNの設定方法が違う</strong>。iPhoneは自動設定または指定プロファイル、Androidは自動・一覧から選択・手動入力です。</p>
+          <div class="sb-cta">
+            <a class="sb-btn ghost" href="sim-norikae-mnp.html">格安SIM乗り換えのMNP手順を見る<span class="arrow" aria-hidden="true">›</span></a>
+          </div>
+        </div>
+      </li>
+      <li>
+        <span class="sn" aria-hidden="true">3</span>
+        <div class="sb-body">
+          <p><strong>つながらないときは症状から切り分ける</strong>。eSIMを自己判断で削除する前に、再発行の要否を契約先に確認しましょう。</p>
+          <div class="sb-cta">
+            <a class="sb-btn" data-pid="s00000017964001" href="https://www.libmo.jp/plan/">LIBMOのプランと条件を見る<span class="arrow" aria-hidden="true">›</span></a>
+          </div>
+        </div>
+      </li>
+    </ol>
+    <p class="sb-pr"><span class="pr-tag">PR</span><span>2026年12月29日確認。ボタンは提携先の公式サイト・申込ページへ移動します。条件はリンク先で最新をご確認ください。</span></p>
+  </section>
+
+  <section aria-labelledby="prep">
+    <h2 class="sec" id="prep">まず準備するもの</h2>
+    <ul class="check-list">
+      <li>乗り換え先のSIMカード、またはeSIMの設定案内</li>
+      <li>安定したWi-Fi</li>
+      <li>乗り換え先の公式初期設定ガイド</li>
+      <li>発着信やSMSを確認できる家族などの電話</li>
+    </ul>
+    <p>物理SIMとeSIMで手順が異なります。SIMの種類だけでAPN設定の要否は判断しないようにしましょう。機種変更を伴う乗り換えなら、<a href="sim-norikae-data-iko.html">電話帳・写真・LINEのデータ移行手順</a>も先に確認しておくと安心です。</p>
+  </section>
+
+  <section aria-labelledby="diff">
+    <h2 class="sec" id="diff">iPhoneとAndroidの初期設定の違い</h2>
+    <div class="table-scroll">
+      <table class="compare">
+        <thead><tr><th>項目</th><th>確認方法</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="項目">SIMの認識</td>
+            <td data-label="確認方法">iPhone：モバイル通信／Android：SIM設定</td>
+          </tr>
+          <tr>
+            <td data-label="項目">APN</td>
+            <td data-label="確認方法">iPhone：自動設定または指定プロファイル等／Android：自動・一覧から選択・手動入力</td>
+          </tr>
+          <tr>
+            <td data-label="項目">通信回線</td>
+            <td data-label="確認方法">複数のSIMがある場合は新しい回線を指定</td>
+          </tr>
+          <tr>
+            <td data-label="項目">動作確認</td>
+            <td data-label="確認方法">どちらもWi-Fiを切って通信を確認、必要に応じて発着信・SMSを試す</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">※メニュー名や設定の要否は機種・OS・契約先によって異なります。出典：<a href="https://support.apple.com/ja-jp/109317" rel="noopener" target="_blank">Apple「eSIMでデュアルSIMを活用する」</a>・<a href="https://support.google.com/pixelphone/answer/9449293?hl=ja" rel="noopener" target="_blank">Google Pixel ヘルプ「Google Pixel でデュアル SIM を使用する方法」</a>（2026年12月29日確認）。</p>
+  </section>
+
+  <h2 class="sec" id="steps">格安SIMの初期設定を5ステップで進める</h2>
+  <div class="step-list">
+    <section class="step-card">
+      <div class="sc-head"><span class="sc-num" aria-hidden="true">1</span><h2>回線の開通とSIMの認識を確認</h2></div>
+      <p>乗り換え先のマイページなどで<strong>開通手続きが完了しているか</strong>確認します。物理SIMは端末の電源を切り、向きを確認してトレイにセット。eSIMは契約先が指定するアプリやQRコードなどで設定します。</p>
+      <p>SIMが認識されない場合は、まず回線の有効化と対応機種を確認してください。開通前に端末設定だけを変えても解決しない場合があります。開通までの日数は<a href="sim-norikae-nissu.html">乗り換えは何日かかる？</a>、電話番号の引き継ぎは<a href="sim-norikae-mnp.html">MNP手順</a>でまとめています。</p>
+    </section>
+
+    <section class="step-card">
+      <div class="sc-head"><span class="sc-num" aria-hidden="true">2</span><h2>新しいSIMを通信に使う回線に指定</h2></div>
+      <p>iPhoneの「設定」→「モバイル通信」、Google Pixelの「設定」→「ネットワークとインターネット」→「SIM」などから新しい回線が有効か確認します。複数回線を使う場合は<strong>データ通信用、通話用、SMS用</strong>の選択も確認しましょう。設定名や通話・SMSの選択方法は端末ごとに異なります。</p>
+      <p>出典：<a href="https://support.apple.com/ja-jp/109317" rel="noopener" target="_blank">Apple「eSIMでデュアルSIMを活用する」</a>・<a href="https://support.google.com/pixelphone/answer/9449293?hl=ja" rel="noopener" target="_blank">Google Pixel ヘルプ「Google Pixel でデュアル SIM を使用する方法」</a>（2026年12月29日確認）。</p>
+    </section>
+
+    <section class="step-card">
+      <div class="sc-head"><span class="sc-num" aria-hidden="true">3</span><h2>必要な場合だけAPNを設定</h2></div>
+      <p><strong>iPhoneの場合</strong></p>
+      <ol class="num-list">
+        <li>Wi-Fiに接続して契約先の案内を開く。</li>
+        <li>自動設定で利用できるか、指定プロファイルが必要かを確認。</li>
+        <li>必要なら公式サイト・公式アプリから入手し、設定画面でインストールする。旧APNプロファイルの削除が指示されている場合は、対象のものだけ削除してから進めます。仕事・学校の管理プロファイルや利用中の別回線は不用意に削除しないでください。</li>
+      </ol>
+      <p>例：IIJmioのiOS向け案内では、<strong>データeSIM（ドコモ網）を除き、APNプロファイルの導入が必要</strong>と記載されています（<a href="https://www.iijmio.jp/hdd/devices/config.html" rel="noopener" target="_blank">IIJmio公式「iOS APN構成プロファイル」</a>・<a href="https://support.apple.com/ja-jp/102400" rel="noopener" target="_blank">Apple「構成プロファイルをインストールする」</a>・2026年12月29日確認）。</p>
+      <p><strong>Androidの場合</strong></p>
+      <ol class="num-list">
+        <li>SIM設定からアクセスポイント名（APN）の画面を開く。</li>
+        <li>新しい通信会社の設定が一覧にあれば選択。</li>
+        <li>なければ契約先の公式ガイドに従い、APNや認証項目を入力して保存し、その設定を選ぶ。</li>
+      </ol>
+      <p>表示名とAPNの接続先は別の項目です。別の通信会社の設定値を流用しないでください。自動設定で通信できる端末なら、無理に変更する必要はありません（<a href="https://www.iijmio.jp/simguide/esim/apn-setup.html" rel="noopener" target="_blank">IIJmio「APN設定とは？」</a>・<a href="https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2024/00124/" rel="noopener" target="_blank">楽天モバイル「APN設定とは？」</a>・2026年12月29日確認）。</p>
+      <p class="tip">間違ったAPNを入力すると通信できなくなります。Appleは、通信事業者やモバイルデバイス管理者の指示がない限りAPNを編集しないよう案内しています（<a href="https://support.apple.com/ja-jp/102483" rel="noopener" target="_blank">Apple「iPhoneやiPadでAPNを表示・編集する」</a>・2026年12月29日確認）。</p>
+    </section>
+
+    <section class="step-card">
+      <div class="sc-head"><span class="sc-num" aria-hidden="true">4</span><h2>通信・発着信・SMSをそれぞれ確認</h2></div>
+      <p>Wi-Fiをオフにして、モバイルデータ通信で新しいページを開きます。音声通話付きの契約なら標準の電話アプリで発信と着信を、SMS対応なら通常のSMS送信と受信を試します。<strong>LINE、iMessage、RCSだけの通信確認では通常のSMSが使えるか判断できません</strong>。通話・SMSに料金がかかる場合があるため契約先の料金を確認してください。</p>
+      <p>データ専用SIMなど、契約上利用できない機能はテスト対象外です。音声通話の有無は<a href="sim-only-contract-chui.html">SIMのみ契約の注意点</a>、乗り換え前に確認しておきたい条件は<a href="sim-first-conditions.html">格安SIM乗り換え前に確認する5つ</a>でまとめています。</p>
+      <div class="sb-cta">
+        <a class="sb-btn" data-aff data-pid="s00000000979014" href="https://px.a8.net/svt/ejp?a8mat=4BGMK5+6AU716+7JY+2BCWEQ">BB.exciteモバイル Fitの条件を見る<span class="arrow" aria-hidden="true">›</span></a>
+      </div>
+      <p class="note"><span class="pr-tag">PR</span> ボタンは提携先の申込ページへ移動します。料金と条件はリンク先で最新をご確認ください。</p>
+    </section>
+
+    <section class="step-card">
+      <div class="sc-head"><span class="sc-num" aria-hidden="true">5</span><h2>つながらない症状に合わせて見直す</h2></div>
+      <div class="table-scroll">
+        <table class="compare">
+          <thead><tr><th>症状</th><th>最初に確認する項目</th></tr></thead>
+          <tbody>
+            <tr><td data-label="症状">圏外・SIMなし</td><td data-label="最初に確認する項目">開通状態、SIMの装着・有効化、対応機種</td></tr>
+            <tr><td data-label="症状">電波はあるがネット不可</td><td data-label="最初に確認する項目">モバイルデータのON、使用する回線、APN</td></tr>
+            <tr><td data-label="症状">ネットは使えるが電話不可</td><td data-label="最初に確認する項目">音声通話対応契約、通話回線、端末の対応状況</td></tr>
+            <tr><td data-label="症状">SMSだけ不可</td><td data-label="最初に確認する項目">SMS対応契約、送信回線、宛先</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>機内モードのオン・オフや再起動、OS・キャリア設定の確認も試せます。解決しない場合は、契約先の障害情報を確認し、機種名・OS・症状を伝えて問い合わせましょう（<a href="https://support.apple.com/ja-jp/120000" rel="noopener" target="_blank">Apple「SOS」「圏外」「検索中」と表示される場合</a>・<a href="https://support.apple.com/ja-jp/118427" rel="noopener" target="_blank">Apple「iPhoneで電話の発信／受信ができない場合」</a>・<a href="https://support.google.com/pixelphone/answer/14116080?hl=ja" rel="noopener" target="_blank">Google Pixel ヘルプ「モバイル接続に関する問題を解決する」</a>・2026年12月29日確認）。</p>
+      <p class="tip">ネットワーク設定のリセットは最後の手段です。保存されたWi-FiやVPN・APN設定等も消える場合があります。eSIMを自己判断で削除する前に、再発行の要否を契約先に確認してください（<a href="https://support.apple.com/ja-jp/118427" rel="noopener" target="_blank">Apple公式</a>・2026年12月29日確認）。</p>
+    </section>
+  </div>
+
+  <section aria-labelledby="faq">
+    <h2 class="sec" id="faq">よくある質問</h2>
+    <details class="faq">
+      <summary>SIMを入れ替えるだけで使えますか？</summary>
+      <p>自動設定できる場合もあります。機種と契約先の案内でAPN設定の要否を確認しましょう。</p>
+    </details>
+    <details class="faq">
+      <summary>iPhoneでAPNの入力画面がありません。</summary>
+      <p>APNの編集が許可されていない回線もあります。指定プロファイルや自動設定など、契約先の方法を確認してください（<a href="https://support.apple.com/ja-jp/102483" rel="noopener" target="_blank">Apple公式</a>・2026年12月29日確認）。</p>
+    </details>
+    <details class="faq">
+      <summary>電話ができるのにネットが使えません。</summary>
+      <p>データ通信用のSIM、モバイルデータ通信、APNの順に確認してください。通話ができるだけではデータ通信の成功を意味しません。</p>
+    </details>
+    <details class="faq">
+      <summary>Wi-FiではLINEが使えるのにSMSが届きません。</summary>
+      <p>SMS対応契約か、携帯回線が有効かを確認しましょう。アプリのメッセージとSMSは同じではありません（<a href="https://support.apple.com/ja-jp/118433" rel="noopener" target="_blank">Apple公式</a>・2026年12月29日確認）。</p>
+    </details>
+    <details class="faq">
+      <summary>eSIMを削除すれば直りますか？</summary>
+      <p>最初から削除するのは避けましょう。再発行や再設定が必要になる場合があります。契約先の指示を受けて対応してください。</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="matome">
+    <h2 class="sec" id="matome">まとめ</h2>
+    <p>乗り換え後の初期設定は、<strong>開通→回線選択→APN→動作確認→症状別の対処</strong>の順が基本です。これから契約先を選ぶ方は、料金だけでなく、自分の端末の対応状況や初期設定サポート、音声・SMS対応も比較しましょう。</p>
+    <p>乗り換え先の候補は<a href="../categories/sim.html">格安スマホ・格安SIMの比較候補</a>、特典は<a href="../categories/cashback.html">キャッシュバック比較</a>、月額の見直しは<a href="../tools/fixed-cost-check.html">固定費チェック計算機</a>で確認できます。</p>
+  </section>
+
+  <section aria-labelledby="next">
+    <h2 class="sec" id="next">次に読む</h2>
+    <div class="article-list">
+      <a class="article-item" href="../categories/sim.html"><strong>格安スマホ・格安SIMの比較候補</strong><span>向いている人・いいところ・チェックで並べています</span></a>
+      <a class="article-item" href="sim-norikae-mnp.html"><strong>格安SIM乗り換えのMNP手順</strong><span>ワンストップと予約番号の使い分け・有効期限と残り日数</span></a>
+      <a class="article-item" href="sim-norikae-nissu.html"><strong>格安SIMの乗り換えは何日かかる？</strong><span>申し込みから開通までの日数と切替日の注意点</span></a>
+      <a class="article-item" href="sim-norikae-data-iko.html"><strong>乗り換えで電話帳・写真・LINEはどう移す？</strong><span>データ移行の手順と旧端末を初期化する前のチェック</span></a>
+      <a class="article-item" href="sim-first-conditions.html"><strong>格安SIMに乗りかえる前に確認する5つ</strong><span>SIMロック・eSIM・家族割の落とし穴</span></a>
+      <a class="article-item" href="sim-only-contract-chui.html"><strong>SIMのみ契約の注意点</strong><span>データ専用SIMでできること・初期費用・本人確認</span></a>
+      <a class="article-item" href="sim-norikae-timing.html"><strong>乗り換え日は月末と月初のどちらが得？</strong><span>日割り・MNPの期限から切り替え日を決める</span></a>
+      <a class="article-item" href="sim-norikae-saizai.html"><strong>端末の残債・分割払いが残っていても乗り換えられる？</strong><span>解約後の支払い・返却プログラム・残す/返す/買い替える</span></a>
+      <a class="article-item" href="sim-norikae-demerit.html"><strong>格安SIM乗り換えのデメリット5つ</strong><span>速度・端末・キャリアメール・MNP・総額の確認点</span></a>
+      <a class="article-item" href="sim-norikae-carrier-mail.html"><strong>キャリアメールは乗り換えても残せる？</strong><span>3社の持ち運び料金・申込期限・必要なID</span></a>
+      <a class="article-item" href="sim-norikae-kazokuwari-setwari.html"><strong>家族割・セット割は乗り換えでどうなる？</strong><span>本人・残る家族・自宅ネットを合計して比べる</span></a>
+      <a class="article-item" href="../categories/cashback.html"><strong>キャッシュバック比較</strong><span>光回線・ホームルーター・SIMの特典を確認日つきで</span></a>
+      <a class="article-item" href="../tools/fixed-cost-check.html"><strong>固定費チェック計算機</strong><span>今の通信費を数字で見る</span></a>
+    </div>
+  </section>
+
+  <section aria-labelledby="lab-links">
+    <h2 class="sec" id="lab-links">くらし比較ラボの別の場所</h2>
+    <div class="article-list">
+      <a class="article-item" href="https://note.com/kurashi_datalog" rel="noopener" target="_blank"><strong>note｜くらしデータログ</strong><span>数字で確かめた家計の記録を連載しています</span></a>
+      <a class="article-item" href="https://kurashilab-jp.booth.pm/" rel="noopener" target="_blank"><strong>BOOTH｜くらしラボのショップ</strong><span>家計の整理に使えるテンプレートを配布しています</span></a>
+    </div>
+  </section>
+
+  <p class="note">本記事の手順・条件は2026年12月29日に各社の公式サイトで確認した内容です。メニュー名や設定の要否は、機種・OSのバージョン・契約先によって変わることがあります。お手続きの前に、必ずご利用の端末と各社の公式ページで最新の案内をご確認ください。参照：Apple（eSIMでデュアルSIMを活用する／構成プロファイルをインストールする／iPhoneやiPadでAPNを表示・編集する／「SOS」「圏外」「検索中」と表示される場合／iPhoneで電話の発信／受信ができない場合／iPhoneやiPadでメッセージを送受信できない場合）、Google（Google Pixel でデュアルSIMを使用する方法／モバイル接続に関する問題を解決する）、IIJmio（iOS APN構成プロファイル／APN設定とは？）、楽天モバイル（APN設定とは？）。</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="サイト情報">
+      <a href="../about.html">運営について</a>
+      <a href="../disclaimer.html">広告表示・免責</a>
+      <a href="../privacy.html">プライバシーポリシー</a>
+      <a href="../sitemap.html">サイトマップ</a>
+    </nav>
+    <p>料金・キャンペーン内容は変更されることがあります。お申込み前に必ず各公式サイトで最新の条件をご確認ください。</p>
+    <p>&copy; <span data-year>2026</span> くらし比較ラボ</p>
+  </div>
+</footer>
+<script src="../assets/js/app.js" defer></script>
+<!-- A8 インプレッション計測タグ（このページに掲載している広告素材のみ） -->
+<div class="a8-pixels" aria-hidden="true">
+<img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGMK5+6AU716+7JY+2BCWEQ" alt="">
+</div>
+</body>
+</html>
